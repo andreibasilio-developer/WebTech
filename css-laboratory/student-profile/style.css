@@ -9,10 +9,19 @@ html {
 body {
   font-family: Arial, sans-serif;
 }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
 nav {
   display: flex;
   padding: 20px;
   justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
 }
 nav ul {
   display: flex;
@@ -93,7 +102,7 @@ nav ul a {
   height: 150px;
   width: 220px;
   margin-bottom: 20px;
-  margin-top: 10px; 
+  margin-top: 10px;
   object-fit: cover;
 }
 #Projects h2 {
@@ -109,11 +118,11 @@ nav ul a {
 }
 
 @media (max-width: 600px) {
-    .skills-container .project-container {
-        flex-direction: column;
-    }
+  .skills-container .project-container {
+    flex-direction: column;
+  }
 
-    nav ul {
-        flex-direction: column;
-    }
+  nav ul {
+    flex-direction: column;
+  }
 }
