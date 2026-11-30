@@ -39,4 +39,10 @@ nav ul a {
 #Home p {
   margin: 10px;
 }
-
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 20px;
+}
