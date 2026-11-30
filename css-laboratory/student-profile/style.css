@@ -19,8 +19,16 @@ nav ul {
   gap: 20px;
   list-style: none;
 }
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bolder;
+}
+.logo {
+  color: #3b82f6;
+}
 
 #Home {
-  background-color: blue;
+  background-color: #2d65c0;
   text-align: center;
 }
