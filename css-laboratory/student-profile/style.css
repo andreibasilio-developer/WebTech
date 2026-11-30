@@ -73,11 +73,23 @@ nav ul a {
 }
 .skills-container {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
   padding: 40px 20px;
 }
 .cards {
+  width: 280px;
   background-color: lightgrey;
   border-radius: 10%;
   padding: 30px 30px;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+}
+.cards img {
+  height: 150px;
+  width: 220px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  object-fit: cover;
 }
