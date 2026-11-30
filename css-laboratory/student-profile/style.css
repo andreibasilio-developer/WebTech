@@ -3,10 +3,24 @@
   padding: 0;
   box-sizing: border-box;
 }
+html {
+  scroll-behavior: smooth;
+}
 body {
   font-family: Arial, sans-serif;
 }
-.info {
+nav {
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+#Home {
   background-color: blue;
   text-align: center;
 }
