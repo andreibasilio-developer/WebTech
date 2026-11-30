@@ -107,3 +107,13 @@ nav ul a {
   flex-wrap: wrap;
   padding: 40px 20px;
 }
+
+@media (max-width: 600px) {
+    .skills-container .project-container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+}
