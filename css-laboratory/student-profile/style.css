@@ -18,6 +18,7 @@ nav ul {
   display: flex;
   gap: 20px;
   list-style: none;
+  margin-right: 40px;
 }
 nav ul a {
   text-decoration: none;
@@ -33,5 +34,9 @@ nav ul a {
 #Home {
   background-color: #2d65c0;
   text-align: center;
-  padding: 80px;
+  padding: 80px 20px;
 }
+#Home p {
+  margin: 10px;
+}
+
