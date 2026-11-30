@@ -19,13 +19,15 @@ nav ul {
   gap: 20px;
   list-style: none;
 }
-nav a {
+nav ul a {
   text-decoration: none;
   color: #333;
   font-weight: bolder;
 }
 .logo {
   color: #3b82f6;
+  font-weight: bolder;
+  text-decoration: none;
 }
 
 #Home {
