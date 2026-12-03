@@ -120,15 +120,17 @@ nav ul a {
 }
 .contact-wrapper {
   padding: 40px 20px;
-
 }
-.contact-wrapper ul a{
+.contact-wrapper ul a {
   list-style: none;
   text-decoration: none;
   font-weight: bolder;
-  
 }
-
+.footer {
+  background-color: #2d65c0;
+  padding: 50px 20px;
+  color: #fff;
+}
 @media (max-width: 600px) {
   .skills-container .project-container {
     flex-direction: column;
