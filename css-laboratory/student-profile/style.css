@@ -125,8 +125,10 @@ nav ul a {
 .contact-wrapper ul a{
   list-style: none;
   text-decoration: none;
+  font-weight: bolder;
   
 }
+
 @media (max-width: 600px) {
   .skills-container .project-container {
     flex-direction: column;
